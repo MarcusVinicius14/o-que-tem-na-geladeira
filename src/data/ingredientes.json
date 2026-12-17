@@ -1,0 +1,41 @@
+[
+  { "id": "ovo", "nome": "Ovo", "emoji": "🥚", "categoria": "Proteínas" },
+  { "id": "frango", "nome": "Frango", "emoji": "🍗", "categoria": "Proteínas" },
+  { "id": "carne-moida", "nome": "Carne moída", "emoji": "🥩", "categoria": "Proteínas" },
+  { "id": "atum", "nome": "Atum em lata", "emoji": "🐟", "categoria": "Proteínas" },
+  { "id": "bacon", "nome": "Bacon", "emoji": "🥓", "categoria": "Proteínas" },
+  { "id": "linguica", "nome": "Linguiça", "emoji": "🌭", "categoria": "Proteínas" },
+
+  { "id": "queijo", "nome": "Queijo", "emoji": "🧀", "categoria": "Laticínios" },
+  { "id": "leite", "nome": "Leite", "emoji": "🥛", "categoria": "Laticínios" },
+  { "id": "manteiga", "nome": "Manteiga", "emoji": "🧈", "categoria": "Laticínios" },
+  { "id": "creme-de-leite", "nome": "Creme de leite", "emoji": "🥫", "categoria": "Laticínios" },
+  { "id": "requeijao", "nome": "Requeijão", "emoji": "🫙", "categoria": "Laticínios" },
+
+  { "id": "tomate", "nome": "Tomate", "emoji": "🍅", "categoria": "Legumes e verduras" },
+  { "id": "cebola", "nome": "Cebola", "emoji": "🧅", "categoria": "Legumes e verduras" },
+  { "id": "alho", "nome": "Alho", "emoji": "🧄", "categoria": "Legumes e verduras" },
+  { "id": "batata", "nome": "Batata", "emoji": "🥔", "categoria": "Legumes e verduras" },
+  { "id": "cenoura", "nome": "Cenoura", "emoji": "🥕", "categoria": "Legumes e verduras" },
+  { "id": "brocolis", "nome": "Brócolis", "emoji": "🥦", "categoria": "Legumes e verduras" },
+  { "id": "milho", "nome": "Milho", "emoji": "🌽", "categoria": "Legumes e verduras" },
+  { "id": "pimentao", "nome": "Pimentão", "emoji": "🫑", "categoria": "Legumes e verduras" },
+  { "id": "espinafre", "nome": "Espinafre", "emoji": "🥬", "categoria": "Legumes e verduras" },
+
+  { "id": "arroz", "nome": "Arroz", "emoji": "🍚", "categoria": "Grãos e massas" },
+  { "id": "macarrao", "nome": "Macarrão", "emoji": "🍝", "categoria": "Grãos e massas" },
+  { "id": "pao", "nome": "Pão", "emoji": "🍞", "categoria": "Grãos e massas" },
+  { "id": "farinha-de-trigo", "nome": "Farinha de trigo", "emoji": "🌾", "categoria": "Grãos e massas" },
+  { "id": "aveia", "nome": "Aveia", "emoji": "🥣", "categoria": "Grãos e massas" },
+  { "id": "feijao", "nome": "Feijão cozido", "emoji": "🫘", "categoria": "Grãos e massas" },
+
+  { "id": "banana", "nome": "Banana", "emoji": "🍌", "categoria": "Frutas e doces" },
+  { "id": "limao", "nome": "Limão", "emoji": "🍋", "categoria": "Frutas e doces" },
+  { "id": "chocolate", "nome": "Chocolate em pó", "emoji": "🍫", "categoria": "Frutas e doces" },
+  { "id": "acucar", "nome": "Açúcar", "emoji": "🍬", "categoria": "Frutas e doces" },
+  { "id": "mel", "nome": "Mel", "emoji": "🍯", "categoria": "Frutas e doces" },
+
+  { "id": "sal", "nome": "Sal", "emoji": "🧂", "categoria": "Básicos", "basico": true },
+  { "id": "oleo", "nome": "Óleo ou azeite", "emoji": "🫒", "categoria": "Básicos", "basico": true },
+  { "id": "pimenta-do-reino", "nome": "Pimenta-do-reino", "emoji": "🌶️", "categoria": "Básicos", "basico": true }
+]

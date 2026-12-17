@@ -1,0 +1,81 @@
+.ingredientes {
+  padding-bottom: 7rem;
+}
+
+.ingredientes__basicos {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.4rem;
+}
+
+.ingredientes__busca {
+  margin: 0.5rem 0 1.5rem;
+}
+
+.ingredientes__grupo {
+  margin-bottom: 1.75rem;
+}
+
+.ingredientes__categoria {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--cor-texto-suave);
+}
+
+.ingredientes__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.ingredientes__barra {
+  position: fixed;
+  left: 50%;
+  bottom: 1rem;
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: min(calc(100% - 2rem), 720px);
+  padding: 0.75rem 0.75rem 0.75rem 1.25rem;
+  border-radius: 999px;
+  background: var(--cor-superficie);
+  box-shadow: var(--sombra-forte);
+  transform: translateX(-50%);
+}
+
+.ingredientes__contador {
+  margin: 0;
+}
+
+.ingredientes__barra-acoes {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+@media (max-width: 520px) {
+  .ingredientes__barra {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.5rem;
+    border-radius: var(--raio);
+    padding: 0.75rem;
+    text-align: center;
+  }
+
+  .ingredientes__barra-acoes {
+    justify-content: space-between;
+  }
+
+  .ingredientes__barra-acoes .tooltip {
+    flex: 1;
+  }
+
+  .ingredientes__barra-acoes .botao--primario {
+    width: 100%;
+  }
+}

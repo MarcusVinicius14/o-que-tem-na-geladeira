@@ -1,0 +1,421 @@
+[
+  {
+    "id": "omelete-de-queijo",
+    "titulo": "Omelete de queijo e tomate",
+    "descricao": "O clássico de quem chegou com fome: pronto em minutos e com o que quase sempre tem em casa.",
+    "emoji": "🍳",
+    "cor": "#FFE8A3",
+    "tempoMinutos": 10,
+    "dificuldade": "Fácil",
+    "porcoes": 1,
+    "destaque": true,
+    "ingredientes": [
+      { "id": "ovo", "quantidade": "2 unidades" },
+      { "id": "queijo", "quantidade": "2 fatias picadas" },
+      { "id": "tomate", "quantidade": "1/2 unidade em cubos" },
+      { "id": "sal", "quantidade": "a gosto" },
+      { "id": "oleo", "quantidade": "1 fio" }
+    ],
+    "passos": [
+      "Bata os ovos com uma pitada de sal até ficarem homogêneos.",
+      "Aqueça uma frigideira antiaderente com um fio de óleo em fogo médio.",
+      "Despeje os ovos e deixe firmar por cerca de 1 minuto, sem mexer.",
+      "Espalhe o queijo e o tomate sobre metade da omelete.",
+      "Dobre ao meio, tampe a frigideira por 1 minuto para o queijo derreter e sirva."
+    ]
+  },
+  {
+    "id": "macarrao-alho-e-oleo",
+    "titulo": "Macarrão alho e óleo",
+    "descricao": "Três ingredientes, quinze minutos e um prato que salva qualquer noite.",
+    "emoji": "🍝",
+    "cor": "#FCD9B8",
+    "tempoMinutos": 15,
+    "dificuldade": "Fácil",
+    "porcoes": 2,
+    "destaque": true,
+    "ingredientes": [
+      { "id": "macarrao", "quantidade": "250 g" },
+      { "id": "alho", "quantidade": "4 dentes fatiados" },
+      { "id": "oleo", "quantidade": "4 colheres (sopa)" },
+      { "id": "sal", "quantidade": "a gosto" },
+      { "id": "pimenta-do-reino", "quantidade": "a gosto" }
+    ],
+    "passos": [
+      "Cozinhe o macarrão em água fervente com sal até ficar al dente.",
+      "Enquanto isso, aqueça o óleo em fogo baixo e doure o alho fatiado, sem deixar queimar.",
+      "Reserve meia xícara da água do cozimento e escorra o macarrão.",
+      "Misture o macarrão ao alho, junte um pouco da água reservada e mexa até ficar brilhante.",
+      "Tempere com pimenta-do-reino e sirva na hora."
+    ]
+  },
+  {
+    "id": "arroz-de-forno",
+    "titulo": "Arroz de forno cremoso",
+    "descricao": "Aproveita o arroz e o frango que sobraram e vira um prato novo e gratinado.",
+    "emoji": "🥘",
+    "cor": "#F9C9A6",
+    "tempoMinutos": 40,
+    "dificuldade": "Médio",
+    "porcoes": 4,
+    "destaque": false,
+    "ingredientes": [
+      { "id": "arroz", "quantidade": "3 xícaras cozido" },
+      { "id": "frango", "quantidade": "2 xícaras desfiado" },
+      { "id": "creme-de-leite", "quantidade": "1 caixinha" },
+      { "id": "milho", "quantidade": "1/2 lata" },
+      { "id": "tomate", "quantidade": "1 unidade picada" },
+      { "id": "queijo", "quantidade": "150 g ralado" },
+      { "id": "sal", "quantidade": "a gosto" }
+    ],
+    "passos": [
+      "Preaqueça o forno a 200 °C.",
+      "Em uma tigela, misture o arroz, o frango, o milho, o tomate e o creme de leite.",
+      "Acerte o sal e transfira para um refratário.",
+      "Cubra com o queijo ralado.",
+      "Leve ao forno por 20 minutos ou até gratinar."
+    ]
+  },
+  {
+    "id": "panqueca-de-banana",
+    "titulo": "Panqueca de banana e aveia",
+    "descricao": "Café da manhã sem farinha e sem açúcar, adoçado só com a banana e um fio de mel.",
+    "emoji": "🥞",
+    "cor": "#FFF1B8",
+    "tempoMinutos": 15,
+    "dificuldade": "Fácil",
+    "porcoes": 2,
+    "destaque": true,
+    "ingredientes": [
+      { "id": "banana", "quantidade": "1 unidade madura" },
+      { "id": "ovo", "quantidade": "2 unidades" },
+      { "id": "aveia", "quantidade": "4 colheres (sopa)" },
+      { "id": "mel", "quantidade": "para servir" },
+      { "id": "oleo", "quantidade": "1 fio para untar" }
+    ],
+    "passos": [
+      "Amasse bem a banana com um garfo.",
+      "Junte os ovos e a aveia e misture até formar uma massa.",
+      "Unte uma frigideira com um fio de óleo e aqueça em fogo baixo.",
+      "Coloque porções da massa e doure cerca de 2 minutos de cada lado.",
+      "Sirva com mel por cima."
+    ]
+  },
+  {
+    "id": "sopa-de-legumes",
+    "titulo": "Sopa de legumes",
+    "descricao": "Reconfortante, barata e ótima para usar os legumes que estão quase passando.",
+    "emoji": "🍲",
+    "cor": "#D6EDC9",
+    "tempoMinutos": 35,
+    "dificuldade": "Fácil",
+    "porcoes": 4,
+    "destaque": false,
+    "ingredientes": [
+      { "id": "batata", "quantidade": "2 unidades em cubos" },
+      { "id": "cenoura", "quantidade": "2 unidades em rodelas" },
+      { "id": "cebola", "quantidade": "1 unidade picada" },
+      { "id": "alho", "quantidade": "2 dentes picados" },
+      { "id": "oleo", "quantidade": "2 colheres (sopa)" },
+      { "id": "sal", "quantidade": "a gosto" }
+    ],
+    "passos": [
+      "Refogue a cebola e o alho no óleo até ficarem transparentes.",
+      "Junte a batata e a cenoura e refogue por mais 2 minutos.",
+      "Cubra com cerca de 1,5 litro de água e tempere com sal.",
+      "Cozinhe em fogo médio por 25 minutos, até os legumes ficarem macios.",
+      "Se quiser um caldo mais grosso, amasse parte dos legumes na própria panela."
+    ]
+  },
+  {
+    "id": "strogonoff-de-frango",
+    "titulo": "Strogonoff de frango",
+    "descricao": "O prato preferido do almoço de domingo, em versão rápida de panela única.",
+    "emoji": "🍛",
+    "cor": "#F7D0A8",
+    "tempoMinutos": 35,
+    "dificuldade": "Médio",
+    "porcoes": 4,
+    "destaque": true,
+    "ingredientes": [
+      { "id": "frango", "quantidade": "500 g em cubos" },
+      { "id": "creme-de-leite", "quantidade": "1 caixinha" },
+      { "id": "tomate", "quantidade": "2 unidades sem pele" },
+      { "id": "cebola", "quantidade": "1 unidade picada" },
+      { "id": "alho", "quantidade": "2 dentes" },
+      { "id": "arroz", "quantidade": "para acompanhar" },
+      { "id": "oleo", "quantidade": "2 colheres (sopa)" },
+      { "id": "sal", "quantidade": "a gosto" }
+    ],
+    "passos": [
+      "Tempere o frango com sal e doure no óleo em fogo alto. Reserve.",
+      "Na mesma panela, refogue a cebola e o alho.",
+      "Junte o tomate picado e cozinhe até desmanchar e formar um molho.",
+      "Volte o frango para a panela e cozinhe por 10 minutos.",
+      "Desligue o fogo, misture o creme de leite e sirva com arroz."
+    ]
+  },
+  {
+    "id": "escondidinho-de-carne",
+    "titulo": "Escondidinho de carne moída",
+    "descricao": "Purê cremoso por cima, carne bem temperada por baixo e queijo gratinado no topo.",
+    "emoji": "🥧",
+    "cor": "#EED6B8",
+    "tempoMinutos": 60,
+    "dificuldade": "Médio",
+    "porcoes": 4,
+    "destaque": false,
+    "ingredientes": [
+      { "id": "batata", "quantidade": "1 kg" },
+      { "id": "carne-moida", "quantidade": "500 g" },
+      { "id": "leite", "quantidade": "1/2 xícara" },
+      { "id": "manteiga", "quantidade": "2 colheres (sopa)" },
+      { "id": "queijo", "quantidade": "100 g ralado" },
+      { "id": "cebola", "quantidade": "1 unidade" },
+      { "id": "alho", "quantidade": "2 dentes" },
+      { "id": "sal", "quantidade": "a gosto" }
+    ],
+    "passos": [
+      "Cozinhe as batatas descascadas em água com sal até ficarem macias.",
+      "Amasse as batatas com a manteiga e o leite até virar um purê liso.",
+      "Refogue a cebola e o alho, junte a carne moída e cozinhe até secar a água. Acerte o sal.",
+      "Em um refratário, faça uma camada de carne e cubra com o purê.",
+      "Espalhe o queijo e leve ao forno a 200 °C por 20 minutos para gratinar."
+    ]
+  },
+  {
+    "id": "bolo-de-caneca",
+    "titulo": "Bolo de caneca de chocolate",
+    "descricao": "Vontade de doce resolvida em 5 minutos, direto no micro-ondas.",
+    "emoji": "🧁",
+    "cor": "#E3C7B3",
+    "tempoMinutos": 5,
+    "dificuldade": "Fácil",
+    "porcoes": 1,
+    "destaque": true,
+    "ingredientes": [
+      { "id": "ovo", "quantidade": "1 unidade" },
+      { "id": "farinha-de-trigo", "quantidade": "4 colheres (sopa)" },
+      { "id": "chocolate", "quantidade": "2 colheres (sopa)" },
+      { "id": "acucar", "quantidade": "3 colheres (sopa)" },
+      { "id": "leite", "quantidade": "3 colheres (sopa)" },
+      { "id": "oleo", "quantidade": "2 colheres (sopa)" }
+    ],
+    "passos": [
+      "Em uma caneca grande, bata o ovo com um garfo.",
+      "Junte o óleo, o leite e o açúcar e misture bem.",
+      "Acrescente o chocolate e a farinha e mexa até não ter grumos.",
+      "Leve ao micro-ondas em potência alta por cerca de 2 minutos.",
+      "Espere 1 minuto antes de comer: ele continua cozinhando no calor da caneca."
+    ]
+  },
+  {
+    "id": "torta-de-atum",
+    "titulo": "Torta de atum de liquidificador",
+    "descricao": "Massa batida no liquidificador e recheio de lata: rende um lanche para a família toda.",
+    "emoji": "🥮",
+    "cor": "#F5E1B9",
+    "tempoMinutos": 50,
+    "dificuldade": "Médio",
+    "porcoes": 6,
+    "destaque": false,
+    "ingredientes": [
+      { "id": "ovo", "quantidade": "3 unidades" },
+      { "id": "leite", "quantidade": "1 xícara" },
+      { "id": "farinha-de-trigo", "quantidade": "1 xícara" },
+      { "id": "oleo", "quantidade": "1/2 xícara" },
+      { "id": "atum", "quantidade": "2 latas escorridas" },
+      { "id": "tomate", "quantidade": "1 unidade picada" },
+      { "id": "cebola", "quantidade": "1/2 unidade picada" },
+      { "id": "sal", "quantidade": "1 colher (chá)" }
+    ],
+    "passos": [
+      "Preaqueça o forno a 180 °C e unte uma forma.",
+      "Bata no liquidificador os ovos, o leite, o óleo, a farinha e o sal.",
+      "Misture o atum, o tomate e a cebola em uma tigela.",
+      "Coloque metade da massa na forma, espalhe o recheio e cubra com o restante da massa.",
+      "Asse por 35 a 40 minutos, até dourar."
+    ]
+  },
+  {
+    "id": "brocolis-gratinado",
+    "titulo": "Brócolis gratinado",
+    "descricao": "Acompanhamento que faz até quem não gosta de verdura pedir mais.",
+    "emoji": "🥦",
+    "cor": "#CFE8C4",
+    "tempoMinutos": 30,
+    "dificuldade": "Fácil",
+    "porcoes": 4,
+    "destaque": false,
+    "ingredientes": [
+      { "id": "brocolis", "quantidade": "1 maço em floretes" },
+      { "id": "creme-de-leite", "quantidade": "1 caixinha" },
+      { "id": "queijo", "quantidade": "100 g ralado" },
+      { "id": "alho", "quantidade": "1 dente amassado" },
+      { "id": "sal", "quantidade": "a gosto" }
+    ],
+    "passos": [
+      "Cozinhe o brócolis no vapor por 5 minutos, mantendo-o firme.",
+      "Misture o creme de leite com o alho e uma pitada de sal.",
+      "Coloque o brócolis em um refratário e cubra com o creme.",
+      "Espalhe o queijo por cima.",
+      "Leve ao forno a 200 °C por 15 minutos para gratinar."
+    ]
+  },
+  {
+    "id": "caldo-de-feijao",
+    "titulo": "Caldo de feijão com bacon",
+    "descricao": "Transforma o feijão de ontem em um caldo encorpado e cheio de sabor.",
+    "emoji": "🥣",
+    "cor": "#E2C2A4",
+    "tempoMinutos": 30,
+    "dificuldade": "Fácil",
+    "porcoes": 4,
+    "destaque": false,
+    "ingredientes": [
+      { "id": "feijao", "quantidade": "3 xícaras com caldo" },
+      { "id": "bacon", "quantidade": "100 g em cubos" },
+      { "id": "linguica", "quantidade": "1 gomo em rodelas" },
+      { "id": "cebola", "quantidade": "1 unidade" },
+      { "id": "alho", "quantidade": "2 dentes" },
+      { "id": "sal", "quantidade": "a gosto" }
+    ],
+    "passos": [
+      "Bata o feijão no liquidificador até formar um creme.",
+      "Em uma panela, frite o bacon e a linguiça na própria gordura.",
+      "Junte a cebola e o alho e refogue até dourar.",
+      "Despeje o feijão batido e cozinhe por 10 minutos, mexendo de vez em quando.",
+      "Acerte o sal e sirva bem quente."
+    ]
+  },
+  {
+    "id": "rabanada",
+    "titulo": "Rabanada de frigideira",
+    "descricao": "Pão dormido ganha vida nova com leite, ovo e açúcar. Não precisa esperar o Natal.",
+    "emoji": "🍞",
+    "cor": "#FBE0A9",
+    "tempoMinutos": 15,
+    "dificuldade": "Fácil",
+    "porcoes": 2,
+    "destaque": false,
+    "ingredientes": [
+      { "id": "pao", "quantidade": "4 fatias grossas" },
+      { "id": "ovo", "quantidade": "2 unidades" },
+      { "id": "leite", "quantidade": "1 xícara" },
+      { "id": "acucar", "quantidade": "3 colheres (sopa)" },
+      { "id": "manteiga", "quantidade": "1 colher (sopa)" }
+    ],
+    "passos": [
+      "Misture o leite com 1 colher de açúcar em um prato fundo.",
+      "Bata os ovos em outro prato.",
+      "Passe cada fatia de pão no leite e depois no ovo.",
+      "Doure as fatias na manteiga, em fogo médio, dos dois lados.",
+      "Polvilhe o restante do açúcar e sirva morna."
+    ]
+  },
+  {
+    "id": "carbonara",
+    "titulo": "Carbonara caseira",
+    "descricao": "Cremosa sem creme de leite: o segredo é a gema com o calor da massa.",
+    "emoji": "🍜",
+    "cor": "#FFE3B0",
+    "tempoMinutos": 20,
+    "dificuldade": "Médio",
+    "porcoes": 2,
+    "destaque": false,
+    "ingredientes": [
+      { "id": "macarrao", "quantidade": "200 g" },
+      { "id": "bacon", "quantidade": "100 g em cubos" },
+      { "id": "ovo", "quantidade": "2 gemas + 1 ovo" },
+      { "id": "queijo", "quantidade": "50 g ralado fino" },
+      { "id": "pimenta-do-reino", "quantidade": "a gosto" },
+      { "id": "sal", "quantidade": "para a água" }
+    ],
+    "passos": [
+      "Cozinhe o macarrão em água com sal.",
+      "Frite o bacon até ficar crocante e desligue o fogo.",
+      "Misture as gemas, o ovo, o queijo e bastante pimenta em uma tigela.",
+      "Escorra a massa, reservando um pouco da água, e junte ao bacon fora do fogo.",
+      "Adicione a mistura de ovos mexendo rápido, com um pouco da água, até virar um creme."
+    ]
+  },
+  {
+    "id": "frango-ao-limao",
+    "titulo": "Frango grelhado ao limão",
+    "descricao": "Marinada simples de limão e alho que deixa o frango suculento e perfumado.",
+    "emoji": "🍋",
+    "cor": "#F4F0A8",
+    "tempoMinutos": 25,
+    "dificuldade": "Fácil",
+    "porcoes": 2,
+    "destaque": false,
+    "ingredientes": [
+      { "id": "frango", "quantidade": "2 filés" },
+      { "id": "limao", "quantidade": "1 unidade (suco e raspas)" },
+      { "id": "alho", "quantidade": "2 dentes amassados" },
+      { "id": "oleo", "quantidade": "1 colher (sopa)" },
+      { "id": "sal", "quantidade": "a gosto" },
+      { "id": "pimenta-do-reino", "quantidade": "a gosto" }
+    ],
+    "passos": [
+      "Tempere os filés com o suco e as raspas do limão, o alho, o sal e a pimenta.",
+      "Deixe marinar por pelo menos 10 minutos.",
+      "Aqueça uma frigideira com o óleo em fogo médio-alto.",
+      "Grelhe os filés por 5 a 6 minutos de cada lado, sem ficar virando.",
+      "Descanse 2 minutos antes de cortar para manter o suco."
+    ]
+  },
+  {
+    "id": "mexido-de-espinafre",
+    "titulo": "Ovos mexidos com espinafre",
+    "descricao": "Café da manhã reforçado e verde, em menos de 10 minutos.",
+    "emoji": "🥬",
+    "cor": "#D9EFC6",
+    "tempoMinutos": 8,
+    "dificuldade": "Fácil",
+    "porcoes": 1,
+    "destaque": false,
+    "ingredientes": [
+      { "id": "ovo", "quantidade": "2 unidades" },
+      { "id": "espinafre", "quantidade": "1 punhado" },
+      { "id": "alho", "quantidade": "1 dente picado" },
+      { "id": "requeijao", "quantidade": "1 colher (sopa)" },
+      { "id": "oleo", "quantidade": "1 fio" },
+      { "id": "sal", "quantidade": "a gosto" }
+    ],
+    "passos": [
+      "Doure o alho no óleo em fogo baixo.",
+      "Junte o espinafre e mexa até murchar.",
+      "Adicione os ovos batidos com sal.",
+      "Mexa devagar até começarem a firmar.",
+      "Desligue o fogo, misture o requeijão e sirva cremoso."
+    ]
+  },
+  {
+    "id": "carne-moida-com-pimentao",
+    "titulo": "Carne moída com legumes",
+    "descricao": "Refogado colorido que vai bem com arroz, no pão ou como recheio.",
+    "emoji": "🫑",
+    "cor": "#F6C7B0",
+    "tempoMinutos": 25,
+    "dificuldade": "Fácil",
+    "porcoes": 3,
+    "destaque": false,
+    "ingredientes": [
+      { "id": "carne-moida", "quantidade": "400 g" },
+      { "id": "pimentao", "quantidade": "1 unidade em cubos" },
+      { "id": "cenoura", "quantidade": "1 unidade ralada" },
+      { "id": "tomate", "quantidade": "1 unidade picada" },
+      { "id": "cebola", "quantidade": "1 unidade picada" },
+      { "id": "oleo", "quantidade": "1 colher (sopa)" },
+      { "id": "sal", "quantidade": "a gosto" }
+    ],
+    "passos": [
+      "Refogue a cebola no óleo até dourar levemente.",
+      "Junte a carne moída e mexa até perder a cor rosada.",
+      "Adicione a cenoura e o pimentão e cozinhe por 5 minutos.",
+      "Acrescente o tomate e um pouco de água e cozinhe até formar um molho.",
+      "Acerte o sal e sirva."
+    ]
+  }
+]

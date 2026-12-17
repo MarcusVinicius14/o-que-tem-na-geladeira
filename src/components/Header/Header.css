@@ -1,0 +1,134 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(255, 248, 240, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.header__conteudo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: var(--altura-header);
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--cor-texto);
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.header__logo strong {
+  color: var(--cor-primaria);
+}
+
+.header__logo-icone {
+  font-size: 1.6rem;
+}
+
+.header__nav {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.header__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  color: var(--cor-texto);
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.header__link:hover {
+  background: var(--cor-primaria-clara);
+}
+
+.header__link--ativo {
+  background: var(--cor-primaria);
+  color: #fff;
+}
+
+.header__link--ativo:hover {
+  background: var(--cor-primaria-escura);
+}
+
+.header__contador {
+  display: inline-grid;
+  place-items: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 0.35rem;
+  border-radius: 999px;
+  background: var(--cor-texto);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.header__menu-botao {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--cor-borda);
+  border-radius: var(--raio-pequeno);
+  background: var(--cor-superficie);
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  .header__menu-botao {
+    display: inline-grid;
+    place-items: center;
+  }
+
+  .header__nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.25rem;
+    padding: 0.75rem 1.25rem 1rem;
+    background: var(--cor-fundo);
+    border-bottom: 1px solid var(--cor-borda);
+    box-shadow: var(--sombra);
+    display: none;
+  }
+
+  .header__nav--aberta {
+    display: flex;
+    animation: menu-abrir 0.2s ease-out;
+  }
+
+  .header__link {
+    justify-content: space-between;
+    padding: 0.75rem 1rem;
+    border-radius: var(--raio-pequeno);
+  }
+}
+
+@media (max-width: 380px) {
+  .header__logo {
+    font-size: 0.95rem;
+  }
+}
+
+@keyframes menu-abrir {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}

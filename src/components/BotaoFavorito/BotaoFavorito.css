@@ -1,0 +1,54 @@
+.botao-favorito {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 2px solid var(--cor-borda);
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.botao-favorito:hover {
+  border-color: var(--cor-primaria);
+}
+
+.botao-favorito--icone {
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  box-shadow: var(--sombra);
+}
+
+.botao-favorito--completo {
+  padding: 0.6rem 1.1rem;
+  border-radius: 999px;
+}
+
+.botao-favorito--ativo {
+  border-color: var(--cor-primaria);
+  background: var(--cor-primaria-clara);
+}
+
+.botao-favorito--ativo .botao-favorito__coracao {
+  animation: coracao-pulsar 0.35s ease-out;
+}
+
+.botao-favorito__coracao {
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+@keyframes coracao-pulsar {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.35);
+  }
+  100% {
+    transform: scale(1);
+  }
+}

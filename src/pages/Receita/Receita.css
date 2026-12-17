@@ -1,0 +1,168 @@
+.receita__voltar {
+  margin-bottom: 0.75rem;
+}
+
+.receita__cabecalho {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  border-radius: 24px;
+}
+
+.receita__emoji {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+  font-size: 5rem;
+}
+
+.receita__cabecalho-texto p {
+  max-width: 55ch;
+}
+
+.receita__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.receita__meta li span {
+  display: inline-block;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.receita__grade {
+  display: grid;
+  grid-template-columns: minmax(260px, 1fr) 2fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.receita__painel {
+  padding: 1.5rem;
+  border-radius: var(--raio);
+  background: var(--cor-superficie);
+  box-shadow: var(--sombra);
+}
+
+.receita__resumo {
+  color: var(--cor-texto-suave);
+  font-weight: 500;
+}
+
+.receita__ingredientes {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.receita__passos {
+  margin: 0 0 1.5rem;
+  padding-left: 1.25rem;
+}
+
+.receita__passos li {
+  padding: 0.4rem 0 0.4rem 0.25rem;
+}
+
+.receita__passos li::marker {
+  color: var(--cor-primaria);
+  font-weight: 700;
+}
+
+.passo-a-passo__topo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.passo-a-passo__progresso {
+  height: 10px;
+  border-radius: 999px;
+  background: var(--cor-fundo);
+  overflow: hidden;
+}
+
+.passo-a-passo__progresso span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--cor-primaria);
+  transition: width 0.3s ease;
+}
+
+.passo-a-passo__texto {
+  min-height: 6rem;
+  margin: 1.5rem 0;
+  font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+  line-height: 1.45;
+  animation: passo-entrar 0.25s ease-out;
+}
+
+.passo-a-passo__acoes {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.passo-a-passo__dica {
+  margin: 1rem 0 0;
+  color: var(--cor-texto-suave);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+@keyframes passo-entrar {
+  from {
+    opacity: 0;
+    transform: translateX(12px);
+  }
+}
+
+@media (max-width: 800px) {
+  .receita__grade {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .receita__cabecalho {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+
+  .receita__emoji {
+    width: 96px;
+    height: 96px;
+    font-size: 3.5rem;
+  }
+
+  .passo-a-passo__acoes .botao {
+    flex: 1;
+  }
+
+  .passo-a-passo__dica {
+    display: none;
+  }
+}

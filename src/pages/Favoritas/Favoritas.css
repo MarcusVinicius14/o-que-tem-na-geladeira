@@ -1,0 +1,14 @@
+.favoritas__ferramentas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 520px) {
+  .favoritas__ferramentas .botao {
+    width: 100%;
+  }
+}

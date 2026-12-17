@@ -1,0 +1,31 @@
+.nao-encontrado {
+  max-width: 640px;
+  text-align: center;
+}
+
+.nao-encontrado__codigo {
+  margin: 1rem 0;
+  font-size: clamp(4rem, 15vw, 7rem);
+  font-weight: 800;
+  line-height: 1;
+  color: var(--cor-primaria);
+  letter-spacing: -0.04em;
+}
+
+.nao-encontrado__codigo span {
+  display: inline-block;
+  animation: girar 4s linear infinite;
+}
+
+.nao-encontrado code {
+  padding: 0.1rem 0.4rem;
+  border-radius: 6px;
+  background: var(--cor-fundo);
+  word-break: break-all;
+}
+
+@keyframes girar {
+  to {
+    transform: rotate(360deg);
+  }
+}
